@@ -1,21 +1,21 @@
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\bin\Debug\WordMan.dll
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\bin\Debug\WordMan.pdb
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\bin\Debug\WordMan.dll.manifest
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\bin\Debug\WordMan.vsto
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\bin\Debug\Microsoft.Office.Tools.Common.v4.0.Utilities.dll
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.csproj.AssemblyReference.cache
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.MultiLevel.LevelStyleSettingsForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.MultiLevelListForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.SplitAndMerge.DocumentMergeForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.StyleSelectionForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.StyleSettings.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.CommonSymbolForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.Properties.Resources.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.MainRibbon.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.GreekLetterForm.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.TypesettingTaskPane.resources
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.csproj.GenerateResource.cache
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.csproj.CoreCompileInputs.cache
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.csproj.Up2Date
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.dll
-D:\Users\YW\Documents\VSTO Develop\WordMan_VSTO\obj\Debug\WordMan.pdb
+F:\02_Program\c_sharp\Git\WordMan_VSTO\bin\Debug\WordMan.dll
+F:\02_Program\c_sharp\Git\WordMan_VSTO\bin\Debug\WordMan.pdb
+F:\02_Program\c_sharp\Git\WordMan_VSTO\bin\Debug\WordMan.dll.manifest
+F:\02_Program\c_sharp\Git\WordMan_VSTO\bin\Debug\WordMan.vsto
+F:\02_Program\c_sharp\Git\WordMan_VSTO\bin\Debug\Microsoft.Office.Tools.Common.v4.0.Utilities.dll
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.csproj.AssemblyReference.cache
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.MultiLevel.LevelStyleSettingsForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.MultiLevelListForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.SplitAndMerge.DocumentMergeForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.StyleSelectionForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.StyleSettings.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.CommonSymbolForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.Properties.Resources.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.MainRibbon.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.GreekLetterForm.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.TypesettingTaskPane.resources
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.csproj.GenerateResource.cache
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.csproj.CoreCompileInputs.cache
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.csproj.Up2Date
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.dll
+F:\02_Program\c_sharp\Git\WordMan_VSTO\obj\Debug\WordMan.pdb
